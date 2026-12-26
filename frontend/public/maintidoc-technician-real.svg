@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 620" role="img" aria-labelledby="title description">
+  <title id="title">Technicien MaintiDoc</title>
+  <desc id="description">Portrait semi-realiste d'un technicien de maintenance avec casque de securite et veste haute visibilite.</desc>
+  <defs>
+    <linearGradient id="skin" x1=".12" y1=".1" x2=".9" y2=".9">
+      <stop offset="0" stop-color="#f1c4a0"/>
+      <stop offset=".48" stop-color="#dca17d"/>
+      <stop offset="1" stop-color="#a96f5d"/>
+    </linearGradient>
+    <linearGradient id="skin-light" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#f9d8b6"/>
+      <stop offset="1" stop-color="#d99b79"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3d4148"/>
+      <stop offset=".55" stop-color="#202833"/>
+      <stop offset="1" stop-color="#111a28"/>
+    </linearGradient>
+    <linearGradient id="helmet" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffef5"/>
+      <stop offset=".72" stop-color="#e5edf3"/>
+      <stop offset="1" stop-color="#bbc9d8"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1=".08" y1=".12" x2=".9" y2=".94">
+      <stop stop-color="#52749a"/>
+      <stop offset=".38" stop-color="#29486e"/>
+      <stop offset="1" stop-color="#152b4d"/>
+    </linearGradient>
+    <linearGradient id="vest" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#ffdb67"/>
+      <stop offset=".5" stop-color="#ffc344"/>
+      <stop offset="1" stop-color="#e99b30"/>
+    </linearGradient>
+    <radialGradient id="face-light" cx=".34" cy=".3" r=".78">
+      <stop stop-color="#fff0d7" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#fff0d7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-25%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="11"/>
+      <feOffset dy="9"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .body { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 4s ease-in-out infinite; }
+    .head { transform-box: view-box; transform-origin: 230px 280px; animation: nod 7s ease-in-out infinite; }
+    .raised-arm { transform-box: view-box; transform-origin: 332px 369px; animation: greet 3.2s ease-in-out infinite; }
+    .eyes { transform-box: view-box; transform-origin: 230px 232px; animation: blink 5.5s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { transform: translateY(0) scaleY(1); } 50% { transform: translateY(-3px) scaleY(1.01); } }
+    @keyframes nod { 0%, 85%, 100% { transform: rotate(0); } 90% { transform: rotate(-1.5deg); } 95% { transform: rotate(.8deg); } }
+    @keyframes greet { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(-2.5deg); } 65% { transform: rotate(1.5deg); } }
+    @keyframes blink { 0%, 46%, 49%, 100% { transform: scaleY(1); } 47.5% { transform: scaleY(.08); } }
+    @media (prefers-reduced-motion: reduce) { .body, .head, .raised-arm, .eyes { animation: none; } }
+  </style>
+  <ellipse cx="230" cy="592" rx="148" ry="18" fill="#06142f" opacity=".42"/>
+  <circle cx="230" cy="258" r="166" fill="#a9cfff" opacity=".06"/>
+  <g class="body" filter="url(#shadow)">
+    <path d="M111 407c12-47 43-72 92-82l27 27 28-27c49 9 81 35 93 82l24 148H84z" fill="url(#jacket)" stroke="#9db8d2" stroke-opacity=".45" stroke-width="2.5"/>
+    <path d="m203 325 27 27-28 51-40-68zM258 352l28-27 40 10-41 68z" fill="#dfe8ef"/>
+    <path d="m230 352-28 51 29 145h31l-32-145 28-51z" fill="#233d5c"/>
+    <path d="M160 348 108 420l55 30 32-91zM300 348l52 72-54 30-34-91z" fill="url(#vest)"/>
+    <path d="m163 356-31 60 24 13 32-61zM297 356l31 60-24 13-32-61z" fill="#fff3cd" opacity=".88"/>
+    <rect x="210" y="396" width="40" height="45" rx="5" fill="#dce8f3"/>
+    <path d="M219 407h22M219 416h17M219 425h19" stroke="#47719c" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M103 482h46M312 482h46M95 545h270" stroke="#fff0bb" stroke-width="5" stroke-linecap="round"/>
+    <path d="M155 447v98M305 447v98" stroke="#b8cce0" stroke-opacity=".4" stroke-width="2"/>
+    <path d="M204 325v-8h52v8l-26 28z" fill="#d7e2ea"/>
+    <g class="raised-arm">
+      <path d="M317 362c31 4 55 23 70 48l-26 36c-23-11-45-23-67-31z" fill="url(#jacket)" stroke="#9db8d2" stroke-opacity=".45" stroke-width="2.5"/>
+      <path d="m363 389 22 19-17 28-22-17z" fill="url(#vest)"/>
+      <path d="m382 415 22-65 20 5-14 72c-2 12-13 21-26 20l-14-2c-7-1-11-8-9-14l4-14z" fill="url(#skin-light)" stroke="#9c6b59" stroke-width="1.5"/>
+      <path d="m402 355 8-34c2-8 13-8 15 0l3 26 5-20c2-8 12-7 13 1l1 27c1 16-11 27-26 26l-13-2z" fill="url(#skin-light)" stroke="#9c6b59" stroke-width="1.5"/>
+      <path d="m423 328 2 14M439 332l-1 13" stroke="#a9715d" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <path d="M142 373c-24 9-40 28-51 51l39 25c19-17 36-34 53-53z" fill="url(#jacket)" stroke="#9db8d2" stroke-opacity=".45" stroke-width="2.5"/>
+    <path d="m103 420-24 39c-7 11-3 25 9 29l14 5c8 3 16-1 19-8l16-37z" fill="url(#skin)" stroke="#9c6b59" stroke-width="1.5"/>
+  </g>
+  <g class="head">
+    <path d="M169 195c0-43 27-73 62-73 39 0 63 30 63 73v48c0 48-26 79-63 79s-62-31-62-79z" fill="url(#hair)"/>
+    <path d="M176 199c0-39 22-64 55-64 34 0 55 25 55 64v43c0 40-22 68-55 68s-55-28-55-68z" fill="url(#skin)"/>
+    <path d="M176 185c15-1 25-13 29-28 15 12 41 19 78 15-8-31-28-49-57-49-32 0-51 22-50 62z" fill="url(#hair)"/>
+    <path d="M179 215c-12 3-16 13-14 27 2 10 8 17 17 17zM284 215c12 3 16 13 14 27-2 10-8 17-17 17z" fill="url(#skin)"/>
+    <path d="M185 253c4 27 19 45 45 48 27-3 43-21 47-48-8 9-20 13-34 12-16-1-35-9-58-12z" fill="#39404a" opacity=".25"/>
+    <path d="M196 272c8 12 20 18 34 18 14 0 26-6 34-18-8 4-20 7-34 7-14 0-26-3-34-7z" fill="#34404d" opacity=".72"/>
+    <path d="M203 303v29l27 24 28-24v-29" fill="url(#skin)"/>
+    <ellipse cx="230" cy="225" rx="56" ry="68" fill="url(#face-light)"/>
+    <path d="M191 218c7-5 16-5 23 0M245 218c7-5 16-5 23 0" fill="none" stroke="#59463f" stroke-width="3" stroke-linecap="round"/>
+    <g class="eyes">
+      <path d="M194 231c6-6 16-6 22 0-5 8-17 8-22 0zM244 231c6-6 16-6 22 0-5 8-17 8-22 0z" fill="#fbf7ee"/>
+      <ellipse cx="207" cy="231" rx="4.1" ry="4.8" fill="#526b75"/>
+      <ellipse cx="257" cy="231" rx="4.1" ry="4.8" fill="#526b75"/>
+      <circle cx="208" cy="231" r="2.1" fill="#182633"/>
+      <circle cx="258" cy="231" r="2.1" fill="#182633"/>
+      <circle cx="209" cy="229.5" r="1" fill="#fff"/>
+      <circle cx="259" cy="229.5" r="1" fill="#fff"/>
+    </g>
+    <path d="M231 232c-2 12-7 23-6 27 3 3 8 3 12 0" fill="none" stroke="#aa745e" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M218 280c7 5 17 5 24 0" fill="none" stroke="#914f4c" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M218 282c7 2 17 2 24 0" stroke="#f4c0a1" stroke-width="1" opacity=".8"/>
+    <path d="M165 169c3-37 29-64 66-64 38 0 64 27 67 64l-13 12H178z" fill="url(#helmet)" stroke="#a9bac6" stroke-width="2.5"/>
+    <path d="M153 176c0-8 6-14 14-14h126c8 0 14 6 14 14v7H153z" fill="#f7f8f1" stroke="#a9bac6" stroke-width="2.5"/>
+    <path d="M221 111h18v59h-18z" fill="#f6c34c" opacity=".92"/>
+    <path d="M170 177h119" stroke="#fff" stroke-width="2" opacity=".8"/>
+    <rect x="216" y="163" width="29" height="14" rx="6" fill="#d8e3eb" stroke="#a9bac6" stroke-width="1"/>
+    <circle cx="230.5" cy="170" r="4" fill="#76baff"/>
+  </g>
+  <path d="M337 190h18M346 181v18M103 270h14M110 263v14" stroke="#9fc9f5" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+</svg>

@@ -1,0 +1,42 @@
+MaintiDoc - demarrage rapide
+================================
+
+1. Lancez 00-installer.bat une seule fois.
+2. Lancez Ollama Desktop ou ollama.exe.
+3. Lancez 01-démarrer-tout.bat.
+4. Attendez les deux fenetres Backend et Frontend.
+5. Ouvrez http://127.0.0.1:5173
+
+Etape par etape
+---------------
+
+Etape 1 - Installation
+Double-cliquez 00-installer.bat.
+Ce script cree .venv, installe Python, installe React et prepare l'OCR.
+
+Etape 2 - Ollama
+Demarrez Ollama Desktop.
+Les modeles requis sont :
+- qwen2.5:1.5b
+- nomic-embed-text:latest
+
+Etape 3 - Backend
+Double-cliquez 02-démarrer-backend.bat.
+L'API sera disponible sur http://127.0.0.1:8001/docs
+
+Etape 4 - Frontend
+Double-cliquez 03-démarrer-frontend.bat.
+L'interface sera disponible sur http://127.0.0.1:5173
+
+Etape 5 - Tout demarrer
+Double-cliquez 01-démarrer-tout.bat.
+Il ouvre le backend, le frontend et l'interface.
+
+Etape 6 - Verifier
+Backend : http://127.0.0.1:8001/api/health
+Documentation API : http://127.0.0.1:8001/docs
+Interface : http://127.0.0.1:5173
+
+Etape 7 - Arreter
+Fermez les deux fenetres MaintiDoc - Backend et MaintiDoc - Frontend
+avec les boutons X.

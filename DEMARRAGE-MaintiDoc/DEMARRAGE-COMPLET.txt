@@ -1,0 +1,113 @@
+MAINTIDOC - COMMANDES A EXECUTER UNE APRES L'AUTRE
+==================================================
+
+PREREQUIS
+----------
+1. Installer Python 3.11 ou plus recent.
+2. Installer Node.js 20 ou plus recent.
+3. Installer Ollama.
+4. Installer Tesseract OCR avec le fichier francais.
+
+OUVRIR POWERSHELL
+-----------------
+Ouvrez PowerShell dans le dossier du projet :
+
+cd "C:\Users\HP\Desktop\Projet_IAGenerative"
+
+
+ETAPE 1 - CREER L'ENVIRONNEMENT PYTHON
+-------------------------------------
+python -m venv .venv
+
+
+ETAPE 2 - INSTALLER LES DEPENDANCES PYTHON
+------------------------------------------
+& ".\.venv\Scripts\python.exe" -m pip install --upgrade pip
+& ".\.venv\Scripts\python.exe" -m pip install -r requirements.txt
+
+
+ETAPE 3 - INSTALLER LES DEPENDANCES REACT
+-----------------------------------------
+cd "C:\Users\HP\Desktop\Projet_IAGenerative\frontend"
+npm install
+
+
+ETAPE 4 - PREPARER TESSERACT OCR
+--------------------------------
+cd "C:\Users\HP\Desktop\Projet_IAGenerative"
+python -m backend.setup_ocr
+
+
+ETAPE 5 - DEMARRER OLLAMA
+-------------------------
+Ouvrez une nouvelle fenetre PowerShell et lancez :
+
+ollama serve
+
+Ne fermez pas cette fenetre.
+
+Si Ollama est deja ouvert avec Ollama Desktop, executez seulement :
+
+ollama list
+
+
+ETAPE 6 - TELECHARGER LES MODELES NECESSAIRES
+---------------------------------------------
+ollama pull qwen2.5:1.5b
+ollama pull nomic-embed-text:latest
+
+Ces deux commandes sont necessaires seulement si les modeles ne sont pas deja installes.
+
+
+ETAPE 7 - DEMARRER LE BACKEND
+-----------------------------
+Ouvrez une nouvelle fenetre PowerShell, puis executez :
+
+cd "C:\Users\HP\Desktop\Projet_IAGenerative"
+& ".\.venv\Scripts\python.exe" -m uvicorn backend.app:app --host 127.0.0.1 --port 8001
+
+Ne fermez pas cette fenetre.
+
+Verifier le backend :
+
+http://127.0.0.1:8001/api/health
+
+Documentation Swagger :
+
+http://127.0.0.1:8001/docs
+
+
+ETAPE 8 - DEMARRER L'INTERFACE REACT
+------------------------------------
+Ouvrez une nouvelle fenetre PowerShell, puis executez :
+
+cd "C:\Users\HP\Desktop\Projet_IAGenerative\frontend"
+npm run dev -- --host 127.0.0.1
+
+Ne fermez pas cette fenetre.
+
+
+ETAPE 9 - OUVRIR MAINTIDOC
+--------------------------
+Ouvrez votre navigateur a cette adresse :
+
+http://127.0.0.1:5173
+
+
+ETAPE 10 - DEMARRAGE ULTRA-RAPIDE APRES L'INSTALLATION
+------------------------------------------------------
+Vous pouvez ensuite utiliser seulement ce script unique :
+
+C:\Users\HP\Desktop\Projet_IAGenerative\DEMARRAGE-MaintiDoc\01-démarrer-tout.bat
+
+Ce script demarre le backend, le frontend et ouvre l'interface.
+
+
+ETAPE 11 - ARRET
+----------------
+Fermez les trois fenetres suivantes :
+1. Ollama
+2. MaintiDoc Backend
+3. MaintiDoc Frontend
+
+Autrement, dans les fenetres backend et frontend, appuyez sur Ctrl+C.

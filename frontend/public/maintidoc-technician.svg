@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 620" role="img" aria-labelledby="title description">
+  <title id="title">Technicienne MaintiDoc</title>
+  <desc id="description">Assistante technicienne en tenue de maintenance, avec casque et veste haute visibilité.</desc>
+  <defs>
+    <linearGradient id="jacket" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#3f78bd"/>
+      <stop offset="1" stop-color="#173565"/>
+    </linearGradient>
+    <linearGradient id="helmet" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe58a"/>
+      <stop offset="1" stop-color="#ffb83f"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7c8a4"/>
+      <stop offset="1" stop-color="#d99575"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="9"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".35"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .technician-body { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 3.8s ease-in-out infinite; }
+    .technician-head { transform-box: view-box; transform-origin: 230px 255px; animation: nod 6s ease-in-out infinite; }
+    .wave-arm { transform-box: view-box; transform-origin: 328px 360px; animation: wave 2.4s ease-in-out infinite; }
+    .eyes { transform-box: view-box; transform-origin: 230px 230px; animation: blink 5.2s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { transform: translateY(0) scaleY(1); } 50% { transform: translateY(-4px) scaleY(1.012); } }
+    @keyframes nod { 0%, 82%, 100% { transform: rotate(0); } 88% { transform: rotate(-2deg); } 94% { transform: rotate(1deg); } }
+    @keyframes wave { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-5deg); } 50% { transform: rotate(2deg); } 75% { transform: rotate(-4deg); } }
+    @keyframes blink { 0%, 44%, 48%, 100% { transform: scaleY(1); } 46% { transform: scaleY(.08); } }
+    @media (prefers-reduced-motion: reduce) {
+      .technician-body, .technician-head, .wave-arm, .eyes { animation: none; }
+    }
+  </style>
+  <ellipse cx="232" cy="592" rx="151" ry="19" fill="#06142f" opacity=".45"/>
+  <circle cx="230" cy="251" r="169" fill="#69aaff" opacity=".07"/>
+  <g class="technician-body" filter="url(#soft-shadow)">
+    <path d="M111 407c12-47 45-72 92-82l27 25 28-25c51 8 84 35 96 82l24 148H84z" fill="url(#jacket)" stroke="#8dbaf2" stroke-opacity=".55" stroke-width="3"/>
+    <path d="m203 325 27 25-28 54-41-69zM258 350l28-25 43 10-42 60z" fill="#e8f1ff"/>
+    <path d="m230 350-28 54 30 146 30-146-32-54z" fill="#263f66"/>
+    <path d="m107 419 62 27-26 108H84zM355 419l-63 27 27 108h79z" fill="#f4bd45" opacity=".96"/>
+    <path d="m119 431 34 15-26 108h-23zM343 431l-34 15 26 108h23z" fill="#fff0b0"/>
+    <path d="M211 390h39v40h-39z" rx="5" fill="#e3edfb" opacity=".96"/>
+    <path d="M220 401h21M220 410h14M220 419h17" stroke="#4082c5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M88 548h286l-11 51H99z" fill="#18325c"/>
+    <path d="M150 441v106M310 441v106" stroke="#a8c8f4" stroke-opacity=".42" stroke-width="3"/>
+    <path d="M115 482h33M314 482h33" stroke="#fff4c8" stroke-width="5" stroke-linecap="round"/>
+    <g class="wave-arm">
+      <path d="M314 361c31 4 56 23 72 49l-27 37c-23-12-45-23-67-31z" fill="url(#jacket)" stroke="#8dbaf2" stroke-opacity=".55" stroke-width="3"/>
+      <path d="m362 390 22 19-18 27-22-17z" fill="#f4bd45"/>
+      <path d="m381 415 22-71 22 7-15 76c-2 13-13 23-27 22l-14-2c-7-1-12-8-10-15l4-14z" fill="url(#skin)" stroke="#bb8069" stroke-width="2"/>
+      <path d="m402 351 9-39c2-8 14-8 16 0l3 30 5-25c2-9 14-8 15 1l1 35c1 18-12 30-29 28l-15-2z" fill="url(#skin)" stroke="#bb8069" stroke-width="2"/>
+      <path d="m423 326 2 17M440 330l-1 15" stroke="#bb8069" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <path d="M145 377c-25 9-43 29-54 54l42 25c20-17 38-35 55-55z" fill="url(#jacket)" stroke="#8dbaf2" stroke-opacity=".55" stroke-width="3"/>
+    <path d="m102 420-26 41c-8 12-3 27 10 31l16 6c8 3 17-1 20-9l17-38z" fill="url(#skin)" stroke="#bb8069" stroke-width="2"/>
+    <path d="m104 462-18 8M112 470l-17 11" stroke="#bb8069" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g class="technician-head">
+    <path d="M169 190c0-44 27-72 64-72s64 28 64 72v54c0 46-27 78-64 78s-64-32-64-78z" fill="#382b36"/>
+    <path d="M176 203c0-39 22-62 56-62s56 23 56 62v43c0 40-22 66-56 66s-56-26-56-66z" fill="url(#skin)"/>
+    <path d="M172 212c-15 14-17 37-8 56l17 11-5-65zM292 212c15 14 17 37 8 56l-17 11 5-65z" fill="#402e39"/>
+    <path d="M187 147c14-25 38-38 67-31 23 5 37 22 45 47-31 3-59-7-79-26-7 15-20 24-39 29z" fill="#382b36"/>
+    <path d="M218 283c8 8 19 8 27 0" fill="none" stroke="#a64f55" stroke-width="3" stroke-linecap="round"/>
+    <g class="eyes" fill="#263449">
+      <ellipse cx="207" cy="229" rx="4" ry="5"/>
+      <ellipse cx="253" cy="229" rx="4" ry="5"/>
+    </g>
+    <path d="M196 215c7-5 15-5 22 0M242 215c7-5 15-5 22 0" fill="none" stroke="#553b3c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M230 232c-1 10-4 18-2 21 2 2 6 2 9 0" fill="none" stroke="#c28268" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M202 303v29l28 24 28-24v-29" fill="url(#skin)"/>
+    <path d="M163 167c3-38 28-65 67-65 40 0 65 27 68 65l-14 9H177z" fill="url(#helmet)" stroke="#bd842b" stroke-width="3"/>
+    <path d="M153 174c0-8 6-14 14-14h122c9 0 16 7 16 15v7H153z" fill="#ffd260" stroke="#bd842b" stroke-width="3"/>
+    <path d="M211 111h39" stroke="#fff2b4" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+    <path d="M169 178h119" stroke="#fff0ac" stroke-width="3" opacity=".8"/>
+    <path d="M208 183h44" stroke="#34557f" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <path d="M335 183h20M345 173v20M104 265h14M111 258v14" stroke="#8dc4ff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+</svg>
